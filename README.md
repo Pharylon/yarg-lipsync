@@ -1,10 +1,14 @@
+
+
+
+
 # yarg-lipsync
 
 Makes Rock Band style lipsync for songs that have none, so the singer in YARG mouths the words. It writes one file,
 `generated-lipsync.milo_xbox`, into a song's folder, and YARG plays it the way it plays a song's own milo. A song that
 already has lipsync is never touched.
 
-[![The same 15 seconds of a song twice: YARG's own lipsync on the left, this project's on the right](docs/lipsync-comparison.webp)](docs/lipsync-comparison.mp4)
+[![The same 15 seconds of a song twice: YARG's own lipsync on the left, this project's on the right](docs/lipsync-comparison.webp)](https://github.com/user-attachments/assets/a262b68e-4848-48e4-a713-93956c047bfb)
 
 *Left: what YARG does for a song with no lipsync. Right: the same song with a file from lipsync-builder.
 Click it for the video with sound.*
