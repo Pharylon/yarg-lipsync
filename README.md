@@ -22,7 +22,7 @@ Click it for the video with sound.*
 ```bash
 lipsync-builder "Songs/Some Artist - Some Song"     # one song
 lipsync-builder "Songs"                             # every song under the folder
-lipsync-builder "Songs" --dry-run | --force | --clean | --verbose
+lipsync-builder "Songs" --dry-run | --force | --clean | --verbose #dry-run says what it would write, force outputs even if there's already a file there. Clean deletes generated files
 ```
 
 If you choose a folder, it'll serach that folder and all folders, looking for any songs without lipsyncs, and generate them.
