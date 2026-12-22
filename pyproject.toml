@@ -1,0 +1,16 @@
+[project]
+name = "yarg-lipsync"
+version = "0.1.0"
+description = "Generates Rock Band style lipsync (milo files) for songs that have none"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "mido", "matplotlib", "torch"]
+
+[project.scripts]
+yarg-lipsync = "yarg_lipsync.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["yarg_lipsync"]

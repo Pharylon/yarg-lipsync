@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- A YARG checkout with its YARG.Core submodule: set YARG_REPO, or pass -p:YargRepo=<folder> -->
+  <PropertyGroup>
+    <YargRepo Condition="'$(YargRepo)' == ''">$(YARG_REPO)</YargRepo>
+    <YargRepo Condition="'$(YargRepo)' == ''">$(HOME)/source/YARG-tools/YARG</YargRepo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(YargRepo)/YARG.Core/YARG.Core/YARG.Core.csproj" />
+  </ItemGroup>
+
+</Project>
